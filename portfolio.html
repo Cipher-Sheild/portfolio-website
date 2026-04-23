@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dr. Priya Mehta | Design Thinking & Innovation | Portfolio</title>
+<meta name="description" content="Dr. Priya Mehta — Professor of Innovation and Design Thinking, researcher, mentor, and innovation catalyst. 15+ years bridging academia and industry."/>
+<meta property="og:title" content="Dr. Priya Mehta | Design Thinking & Innovation"/>
+<meta property="og:description" content="Professor, researcher, and innovation catalyst helping students, startups, and enterprises reimagine possibilities through human-centered design."/>
+<meta property="og:type" content="website"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0e0c0a;
+  --paper:#f5f0e8;
+  --accent:#c8522a;
+  --gold:#d4a84b;
+  --muted:#7a7060;
+  --card:#fffcf5;
+  --border:#e0d8c8;
+  --dark:#080706;
+  --success:#2a8c4a;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
+
+/* ===== SKIP LINK ===== */
+.skip-link{position:fixed;top:-100px;left:1rem;z-index:9999;background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:4px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:1rem}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(245,240,232,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 5%;display:flex;justify-content:space-between;align-items:center;height:60px}
+.nav-brand{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;letter-spacing:.02em;text-decoration:none;color:var(--ink)}
+.nav-brand span{color:var(--accent)}
+.nav-links{display:flex;gap:1.4rem;list-style:none;flex-wrap:nowrap}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:.78rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover,.nav-links a:focus{color:var(--accent)}
+.nav-cv{background:var(--accent);color:#fff !important;padding:.3rem .8rem;border-radius:4px;font-size:.75rem !important}
+.nav-cv:hover{background:#a83e1a !important;color:#fff !important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none;z-index:300}
+.hamburger span{display:block;width:24px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s ease}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{position:fixed;top:60px;left:0;right:0;background:rgba(245,240,232,.98);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);z-index:199;flex-direction:column;padding:0 5%;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s ease;display:flex}
+.mobile-nav.open{max-height:500px;padding:1.2rem 5%}
+.mobile-nav a{text-decoration:none;color:var(--ink);font-size:.95rem;font-weight:500;padding:.7rem 0;border-bottom:1px solid var(--border);letter-spacing:.03em;transition:color .2s}
+.mobile-nav a:last-child{border-bottom:none}
+.mobile-nav a:hover{color:var(--accent)}
+
+/* ===== HERO ===== */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:100px 5% 60px;gap:4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-10%;right:-5%;width:55%;height:120%;background:radial-gradient(ellipse at 60% 40%,rgba(200,82,42,.07) 0%,transparent 70%);pointer-events:none}
+.hero-eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.9rem;display:flex;align-items:center;gap:.6rem}
+.hero-eyebrow::before{content:'';width:24px;height:2px;background:var(--accent);display:inline-block}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4.5vw,3.8rem);line-height:1.12;font-weight:900;margin-bottom:1.2rem}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:1rem;color:var(--muted);max-width:420px;margin-bottom:1.4rem;line-height:1.75}
+.hero-motivation{background:linear-gradient(135deg,rgba(200,82,42,.06),rgba(212,168,75,.06));border-left:3px solid var(--gold);padding:.9rem 1.2rem;border-radius:0 6px 6px 0;margin-bottom:1.8rem;font-size:.88rem;color:var(--muted);font-style:italic;line-height:1.65}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.2rem}
+.tag{background:transparent;border:1px solid var(--border);border-radius:999px;padding:.28rem .85rem;font-size:.76rem;color:var(--muted);letter-spacing:.03em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;text-decoration:none;padding:.75rem 1.8rem;border-radius:4px;font-weight:600;font-size:.88rem;transition:all .25s;border:2px solid var(--accent);cursor:pointer;font-family:'DM Sans',sans-serif;letter-spacing:.02em}
+.btn:hover,.btn:focus{background:#a83e1a;border-color:#a83e1a;transform:translateY(-2px);box-shadow:0 6px 20px rgba(200,82,42,.28);outline:none}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--border)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#fff;border-color:var(--gold)}
+.btn-gold:hover,.btn-gold:focus{background:#b8902e;border-color:#b8902e}
+.btn-outline-gold{background:transparent;color:var(--gold);border-color:var(--gold)}
+.btn-outline-gold:hover{background:var(--gold);color:#fff}
+.btn-sm{padding:.5rem 1.2rem;font-size:.8rem}
+.hero-visual{position:relative;display:flex;flex-direction:column;align-items:center}
+.hero-img-wrap{width:320px;height:380px;background:linear-gradient(145deg,var(--gold) 0%,var(--accent) 100%);border-radius:12px 80px 12px 80px;position:relative;overflow:hidden;box-shadow:18px 18px 0 var(--border)}
+.hero-initials{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:rgba(255,255,255,.18);font-family:'Playfair Display',serif;font-size:7rem;font-weight:900;line-height:1;user-select:none}
+.hero-badge{position:absolute;bottom:-16px;right:-16px;background:var(--card);border:1.5px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;box-shadow:0 8px 24px rgba(0,0,0,.09)}
+.hero-badge .num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--accent);line-height:1}
+.hero-badge .label{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:8px;margin-top:2.5rem;overflow:hidden;width:100%}
+.stat-item{background:var(--card);padding:.9rem;text-align:center}
+.stat-num{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--accent)}
+.stat-label{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+
+/* ===== DT PROCESS STRIP ===== */
+.dt-strip{background:var(--ink);padding:28px 5%;overflow-x:auto}
+.dt-strip-inner{display:flex;align-items:center;gap:0;min-width:600px;max-width:860px;margin:0 auto}
+.dt-step{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.dt-step:not(:last-child)::after{content:'→';position:absolute;right:-12px;top:20px;font-size:1rem;color:var(--gold);z-index:1}
+.dt-circle{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:.4rem;transition:transform .2s}
+.dt-step:hover .dt-circle{transform:scale(1.12)}
+.dt-step-name{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,240,232,.55);font-weight:500}
+.dt-step-tag{font-size:.65rem;color:var(--gold);margin-top:.1rem}
+.dt-circle-1{background:rgba(212,168,75,.18);border:1.5px solid var(--gold)}
+.dt-circle-2{background:rgba(200,82,42,.18);border:1.5px solid var(--accent)}
+.dt-circle-3{background:rgba(100,180,100,.15);border:1.5px solid #5db870}
+.dt-circle-4{background:rgba(80,140,220,.15);border:1.5px solid #5a8ddc}
+.dt-circle-5{background:rgba(180,80,180,.15);border:1.5px solid #b45ab4}
+
+/* ===== IMPACT COUNTERS ===== */
+.impact{background:var(--accent);color:#fff;padding:56px 5%}
+.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:2rem;text-align:center}
+.impact-num{font-family:'Playfair Display',serif;font-size:2.8rem;font-weight:900;line-height:1;display:block}
+.impact-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;opacity:.82;margin-top:.3rem;display:block}
+.impact-icon{font-size:1.6rem;display:block;margin-bottom:.4rem}
+
+/* ===== SECTION SHARED ===== */
+section{padding:80px 5%}
+.section-label{font-size:.73rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.2vw,2.6rem);font-weight:800;line-height:1.2;margin-bottom:.8rem}
+.section-sub{color:var(--muted);max-width:540px;font-size:.93rem;line-height:1.75}
+.section-header{margin-bottom:3rem}
+.divider{width:44px;height:3px;background:var(--accent);border-radius:2px;margin:.8rem 0}
+
+/* ===== ABOUT ===== */
+.about{background:var(--ink);color:var(--paper)}
+.about .section-label{color:var(--gold)}
+.about .section-title{color:var(--paper)}
+.about .divider{background:var(--gold)}
+.about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:5rem;align-items:start}
+.about-quote{font-family:'Playfair Display',serif;font-size:1.4rem;font-style:italic;color:var(--gold);line-height:1.5;border-left:3px solid var(--gold);padding-left:1.4rem;margin-bottom:1.8rem}
+.about-text{color:rgba(245,240,232,.73);line-height:1.85;font-size:.93rem;margin-bottom:.9rem}
+.philosophy-list{list-style:none;margin:1rem 0 1.5rem;display:flex;flex-direction:column;gap:.5rem}
+.philosophy-list li{color:rgba(245,240,232,.65);font-size:.88rem;padding-left:1.2rem;position:relative;line-height:1.65}
+.philosophy-list li::before{content:'▸';position:absolute;left:0;color:var(--gold)}
+.failure-box{background:rgba(200,82,42,.12);border:1px solid rgba(200,82,42,.3);border-radius:8px;padding:1.2rem 1.4rem;margin:1.4rem 0}
+.failure-box .fb-label{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+.failure-box p{color:rgba(245,240,232,.68);font-size:.86rem;line-height:1.72}
+.about-timeline{display:flex;flex-direction:column;gap:1.4rem}
+.timeline-item{display:flex;gap:1.4rem;align-items:flex-start;padding-left:.5rem;border-left:2px solid rgba(212,168,75,.25);position:relative}
+.timeline-item::before{content:'';position:absolute;left:-5px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.tl-year{font-family:'Playfair Display',serif;font-weight:700;color:var(--gold);font-size:.95rem;min-width:52px;padding-top:.1rem}
+.tl-content strong{display:block;color:var(--paper);font-size:.88rem;margin-bottom:.2rem}
+.tl-content span{color:rgba(245,240,232,.5);font-size:.8rem}
+.cv-download{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.5rem;background:rgba(212,168,75,.12);border:1px solid rgba(212,168,75,.35);color:var(--gold);padding:.6rem 1.2rem;border-radius:4px;font-size:.82rem;font-weight:600;text-decoration:none;transition:all .2s;cursor:pointer}
+.cv-download:hover{background:var(--gold);color:var(--ink)}
+
+/* ===== EXPERTISE ===== */
+.expertise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem}
+.exp-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.6rem;transition:all .25s;cursor:default;position:relative;overflow:hidden}
+.exp-card::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transition:transform .3s}
+.exp-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.08)}
+.exp-card:hover::before{transform:scaleX(1)}
+.exp-icon{font-size:1.6rem;margin-bottom:.9rem}
+.exp-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;margin-bottom:.4rem}
+.exp-desc{font-size:.8rem;color:var(--muted);line-height:1.65}
+.exp-tools{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.8rem}
+.exp-tool{font-size:.7rem;background:rgba(200,82,42,.07);border:1px solid rgba(200,82,42,.15);color:var(--accent);padding:.2rem .6rem;border-radius:999px}
+
+/* ===== COURSES ===== */
+.courses{background:#faf7f0}
+.courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.course-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.4rem;display:flex;gap:1rem;align-items:flex-start}
+.course-sem{background:var(--accent);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .65rem;border-radius:4px;white-space:nowrap;flex-shrink:0;margin-top:.2rem}
+.course-name{font-weight:600;font-size:.88rem;margin-bottom:.2rem}
+.course-meta{font-size:.76rem;color:var(--muted)}
+
+/* ===== PROJECTS ===== */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.4rem}
+.proj-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:all .25s;cursor:pointer}
+.proj-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.1)}
+.proj-thumb{height:120px;display:flex;align-items:center;justify-content:center;font-size:2.6rem;position:relative}
+.proj-impact-badge{position:absolute;bottom:10px;right:10px;background:rgba(255,255,255,.9);border-radius:4px;padding:.2rem .6rem;font-size:.68rem;font-weight:700;color:var(--accent)}
+.proj-body{padding:1.3rem}
+.proj-cat{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.35rem}
+.proj-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:.45rem}
+.proj-desc{font-size:.8rem;color:var(--muted);line-height:1.65;margin-bottom:.9rem}
+.proj-btn{display:inline-flex;align-items:center;gap:.4rem;background:transparent;border:1.5px solid var(--accent);color:var(--accent);padding:.38rem .9rem;border-radius:4px;font-size:.76rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif}
+.proj-btn:hover,.proj-btn:focus{background:var(--accent);color:#fff;outline:none}
+
+/* ===== RESEARCH ===== */
+.research-list{display:flex;flex-direction:column;gap:.9rem}
+.research-item{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:1.3rem 1.5rem;transition:all .2s}
+.research-item:hover{box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.res-type{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.3rem}
+.res-title{font-family:'Playfair Display',serif;font-weight:700;font-size:.98rem;margin-bottom:.3rem}
+.res-meta{font-size:.78rem;color:var(--muted)}
+.scholar-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:2rem;color:var(--accent);font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1.5px solid transparent;transition:border-color .2s}
+.scholar-link:hover{border-color:var(--accent)}
+
+/* ===== WORKSHOPS ===== */
+.workshops{background:var(--ink)}
+.workshops .section-title{color:var(--paper)}
+.workshops .section-label{color:var(--gold)}
+.workshops .divider{background:var(--gold)}
+.workshops .section-sub{color:rgba(245,240,232,.58)}
+.ws-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.ws-card{border:1px solid rgba(245,240,232,.13);border-radius:8px;padding:1.4rem;transition:all .25s;position:relative}
+.ws-card:hover{background:rgba(245,240,232,.05);border-color:rgba(212,168,75,.5)}
+.ws-org{font-size:.72rem;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.4rem}
+.ws-title{color:var(--paper);font-family:'Playfair Display',serif;font-size:.95rem;font-weight:700;margin-bottom:.4rem}
+.ws-meta{font-size:.78rem;color:rgba(245,240,232,.42)}
+.ws-tag{position:absolute;top:1rem;right:1rem;font-size:.65rem;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .6rem;border-radius:999px;font-weight:600}
+.ws-tag-corp{background:rgba(212,168,75,.15);color:var(--gold);border:1px solid rgba(212,168,75,.3)}
+.ws-tag-intl{background:rgba(200,82,42,.15);color:var(--accent);border:1px solid rgba(200,82,42,.3)}
+.ws-tag-govt{background:rgba(80,180,80,.12);color:#5db870;border:1px solid rgba(80,180,80,.25)}
+
+/* ===== CONSULTANCY ===== */
+.consultancy-intro{max-width:640px;color:var(--muted);font-size:.93rem;line-height:1.82;margin-bottom:.5rem}
+.consultancy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;margin-bottom:2.5rem}
+.consult-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.7rem;transition:all .25s;position:relative;overflow:hidden}
+.consult-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.consult-card:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(0,0,0,.09)}
+.consult-card:hover::after{transform:scaleX(1)}
+.consult-icon{font-size:1.8rem;margin-bottom:.9rem;display:block}
+.consult-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:.45rem}
+.consult-desc{font-size:.8rem;color:var(--muted);line-height:1.65;margin-bottom:.8rem}
+.consult-outcome{display:inline-flex;align-items:center;gap:.4rem;background:rgba(200,82,42,.07);border:1px solid rgba(200,82,42,.15);padding:.28rem .75rem;border-radius:999px;font-size:.72rem;color:var(--accent);font-weight:600}
+.consult-cta{text-align:center;padding:2rem;background:linear-gradient(135deg,rgba(200,82,42,.06),rgba(212,168,75,.06));border-radius:12px;border:1px dashed var(--border)}
+.consult-cta h3{font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:.5rem}
+.consult-cta p{color:var(--muted);font-size:.88rem;margin-bottom:1.4rem;max-width:400px;margin-left:auto;margin-right:auto}
+
+/* ===== TESTIMONIALS ===== */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem}
+.testi-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.7rem;position:relative}
+.testi-stars{color:var(--gold);font-size:.85rem;letter-spacing:.08em;margin-bottom:.8rem}
+.testi-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:.93rem;line-height:1.75;color:var(--ink);margin-bottom:1.1rem}
+.testi-quote::before{content:'\201C';font-size:2rem;color:var(--accent);line-height:0;vertical-align:-.4em;margin-right:.2rem}
+.testi-author strong{display:block;font-size:.84rem;font-weight:600}
+.testi-author span{font-size:.76rem;color:var(--muted)}
+
+/* ===== MEDIA / AWARDS ===== */
+.media{background:#faf7f0}
+.awards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.award-item{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.3rem;display:flex;gap:.9rem;align-items:flex-start;transition:all .2s}
+.award-item:hover{box-shadow:0 4px 16px rgba(0,0,0,.08);transform:translateY(-2px)}
+.award-icon{font-size:1.5rem;flex-shrink:0}
+.award-title{font-weight:600;font-size:.86rem;margin-bottom:.2rem}
+.award-body{font-size:.76rem;color:var(--muted);line-height:1.55}
+/* TEDx embed placeholder */
+.tedx-wrap{margin-top:2.5rem;border-radius:12px;overflow:hidden;background:var(--ink);position:relative;cursor:pointer;max-width:560px}
+.tedx-thumb{height:200px;background:linear-gradient(135deg,#c8522a,#080706);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.8rem;color:#fff}
+.tedx-play{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-size:1.4rem;transition:all .2s}
+.tedx-wrap:hover .tedx-play{background:var(--accent);border-color:var(--accent);transform:scale(1.08)}
+.tedx-info{padding:1rem 1.2rem}
+.tedx-title{color:var(--paper);font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;margin-bottom:.3rem}
+.tedx-meta{color:rgba(245,240,232,.45);font-size:.76rem}
+.tedx-views{color:var(--gold);font-size:.78rem;font-weight:600}
+
+/* ===== BLOG ===== */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:1.4rem}
+.blog-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:all .25s;cursor:pointer}
+.blog-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.1)}
+.blog-card:focus{outline:2px solid var(--accent);outline-offset:2px}
+.blog-thumb{height:90px;display:flex;align-items:center;justify-content:center;font-size:2.2rem}
+.blog-body{padding:1.3rem}
+.blog-tag{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.35rem}
+.blog-title{font-family:'Playfair Display',serif;font-size:.98rem;font-weight:700;margin-bottom:.35rem;line-height:1.42}
+.blog-meta{font-size:.76rem;color:var(--muted)}
+.blog-read-more{display:inline-flex;align-items:center;gap:.3rem;margin-top:.7rem;font-size:.76rem;color:var(--accent);font-weight:600}
+
+/* ===== CONTACT ===== */
+.contact{background:var(--ink);color:var(--paper)}
+.contact .section-label{color:var(--gold)}
+.contact .section-title{color:var(--paper)}
+.contact .divider{background:var(--gold)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.contact-info p{color:rgba(245,240,232,.62);font-size:.93rem;line-height:1.82;margin-bottom:1.8rem}
+.contact-detail{display:flex;flex-direction:column;gap:.9rem}
+.cd-item{display:flex;align-items:center;gap:.8rem;color:rgba(245,240,232,.68);font-size:.88rem}
+.cd-item a{color:var(--gold);text-decoration:none;transition:color .2s}
+.cd-item a:hover{color:#fff}
+.social-links{display:flex;gap:.7rem;margin-top:1.4rem;flex-wrap:wrap}
+.social-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .9rem;border:1px solid rgba(245,240,232,.18);border-radius:4px;color:rgba(245,240,232,.65);text-decoration:none;font-size:.78rem;transition:all .2s}
+.social-btn:hover,.social-btn:focus{border-color:var(--gold);color:var(--gold)}
+.contact-form{display:flex;flex-direction:column;gap:.9rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.form-group{display:flex;flex-direction:column;gap:.35rem}
+.form-group label{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,240,232,.48)}
+.form-group input,.form-group textarea,.form-group select{background:rgba(245,240,232,.06);border:1px solid rgba(245,240,232,.14);border-radius:4px;padding:.72rem .95rem;color:var(--paper);font-family:'DM Sans',sans-serif;font-size:.88rem;outline:none;transition:border .2s;resize:vertical;width:100%}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold)}
+.form-group input.error,.form-group textarea.error,.form-group select.error{border-color:#e05555}
+.form-group select option{background:#1a1714}
+.form-error{font-size:.73rem;color:#e07575;margin-top:.18rem;display:none}
+.form-error.show{display:block}
+.form-submit{display:flex;justify-content:flex-end;align-items:center;gap:1rem;flex-wrap:wrap}
+.form-success{display:none;background:rgba(42,140,74,.15);border:1px solid rgba(42,140,74,.3);color:#6dce85;padding:.65rem 1rem;border-radius:4px;font-size:.83rem}
+.form-success.show{display:block}
+/* honeypot */
+.hp-field{position:absolute;left:-9999px;top:-9999px;opacity:0;pointer-events:none;tabindex:-1}
+
+/* ===== FOOTER ===== */
+footer{background:#080706;color:rgba(245,240,232,.38);text-align:center;padding:1.4rem 5%;font-size:.78rem}
+footer a{color:var(--gold);text-decoration:none}
+footer span{color:var(--gold)}
+
+/* ===== MODALS ===== */
+.modal-overlay{position:fixed;inset:0;background:rgba(8,7,6,.84);z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{background:var(--card);border-radius:12px;max-width:700px;width:100%;max-height:88vh;overflow-y:auto;transform:translateY(20px);transition:transform .3s;position:relative}
+.modal-overlay.open .modal{transform:none}
+.modal-header{padding:1.8rem 2rem .9rem;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--card);z-index:10}
+.modal-close{position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--muted);padding:.3rem .5rem;line-height:1;transition:color .2s;border-radius:4px}
+.modal-close:hover,.modal-close:focus{color:var(--ink);background:rgba(0,0,0,.06);outline:none}
+.modal-body{padding:1.6rem 2rem 2rem}
+.modal-tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.4rem}
+.modal-title{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:800;line-height:1.3;margin-bottom:.45rem}
+.modal-meta{font-size:.8rem;color:var(--muted);margin-bottom:1.4rem}
+.modal-body p{font-size:.9rem;color:var(--muted);line-height:1.82;margin-bottom:.9rem}
+.modal-body h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;margin:1.4rem 0 .45rem;color:var(--ink)}
+.modal-body ul{padding-left:1.1rem;color:var(--muted);font-size:.86rem;line-height:1.82}
+.dt-stage{display:flex;gap:.9rem;align-items:flex-start;padding:.75rem .95rem;background:rgba(200,82,42,.05);border-radius:6px;margin-bottom:.5rem}
+.dt-stage-label{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);min-width:66px;padding-top:.1rem;flex-shrink:0}
+.dt-stage-content{font-size:.83rem;color:var(--muted);line-height:1.65}
+/* booking */
+.booking-form{display:flex;flex-direction:column;gap:.95rem}
+.booking-form label{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;display:block;margin-bottom:.3rem}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;background:#faf7f0;border:1.5px solid var(--border);border-radius:4px;padding:.7rem .95rem;color:var(--ink);font-family:'DM Sans',sans-serif;font-size:.88rem;outline:none;transition:border .2s}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{border-color:var(--accent)}
+.booking-form input.error,.booking-form select.error{border-color:#e05555}
+.booking-success{display:none;text-align:center;padding:2rem}
+.booking-success .success-icon{font-size:2.8rem;margin-bottom:.9rem}
+.booking-success h3{font-family:'Playfair Display',serif;font-size:1.35rem;margin-bottom:.4rem}
+.booking-success p{color:var(--muted);font-size:.88rem}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ===== BACK TO TOP ===== */
+#back-top{position:fixed;bottom:1.5rem;right:1.5rem;width:42px;height:42px;background:var(--accent);color:#fff;border:none;border-radius:50%;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:190;display:flex;align-items:center;justify-content:center}
+#back-top.visible{opacity:1;pointer-events:all}
+#back-top:hover{transform:translateY(-3px)}
+
+/* ===== MOBILE ===== */
+@media(max-width:920px){
+  .hero{grid-template-columns:1fr;padding-top:90px;gap:2rem}
+  .hero-visual{display:none}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .form-row{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .consultancy-grid{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .modal{border-radius:8px}
+  .modal-header,.modal-body{padding:1.1rem}
+  .impact-grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal{transition:none}
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="#home" class="nav-brand">Dr. <span>Priya Mehta</span></a>
+  <ul class="nav-links" role="list">
+    <li><a href="#about">About</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#workshops">Workshops</a></li>
+    <li><a href="#consultancy">Consulting</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#" class="nav-cv" onclick="downloadCV(event)" aria-label="Download CV">📄 CV</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#expertise" class="mobile-link">Expertise</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#research" class="mobile-link">Research</a>
+  <a href="#workshops" class="mobile-link">Workshops</a>
+  <a href="#consultancy" class="mobile-link">Consulting</a>
+  <a href="#blog" class="mobile-link">Blog</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home" aria-label="Introduction">
+  <div id="main-content" class="hero-content">
+    <div class="hero-eyebrow">Design Thinking · Innovation · Entrepreneurship</div>
+    <h1>Turning <em>Empathy</em> into<br/>Breakthrough Ideas</h1>
+    <p class="hero-sub">Professor, researcher, and innovation catalyst helping students, startups, and enterprises reimagine possibilities through human-centered design.</p>
+    <div class="hero-motivation" role="blockquote">
+      "I've always believed the most important skill an innovator can have isn't technical — it's the willingness to listen without assumptions. Every pivotal moment in my career began with genuinely understanding someone else's struggle."
+    </div>
+    <div class="hero-tags" aria-label="Areas of focus">
+      <span class="tag">Design Thinking</span>
+      <span class="tag">AI Integration</span>
+      <span class="tag">Startup Mentoring</span>
+      <span class="tag">Innovation Labs</span>
+      <span class="tag">Corporate Training</span>
+      <span class="tag">UX Research</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#contact" class="btn">Collaborate With Me</a>
+      <a href="#projects" class="btn btn-ghost">View Work</a>
+      <a href="#" class="btn btn-outline-gold btn-sm" onclick="downloadCV(event)">📄 Download CV</a>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hero-img-wrap">
+      <div class="hero-initials">PM</div>
+      <div class="hero-badge">
+        <div class="num">15+</div>
+        <div class="label">Years of<br/>Impact</div>
+      </div>
+    </div>
+    <div class="stats-row">
+      <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Mentored</div></div>
+      <div class="stat-item"><div class="stat-num">40+</div><div class="stat-label">Workshops</div></div>
+      <div class="stat-item"><div class="stat-num">18</div><div class="stat-label">Publications</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DT PROCESS STRIP -->
+<div class="dt-strip" aria-label="Design Thinking Process Overview">
+  <div class="dt-strip-inner">
+    <div class="dt-step"><div class="dt-circle dt-circle-1">👁️</div><div class="dt-step-name">Empathize</div><div class="dt-step-tag">Understand users</div></div>
+    <div class="dt-step"><div class="dt-circle dt-circle-2">🎯</div><div class="dt-step-name">Define</div><div class="dt-step-tag">Frame the problem</div></div>
+    <div class="dt-step"><div class="dt-circle dt-circle-3">💡</div><div class="dt-step-name">Ideate</div><div class="dt-step-tag">Generate ideas</div></div>
+    <div class="dt-step"><div class="dt-circle dt-circle-4">🔧</div><div class="dt-step-name">Prototype</div><div class="dt-step-tag">Build solutions</div></div>
+    <div class="dt-step"><div class="dt-circle dt-circle-5">✅</div><div class="dt-step-name">Test</div><div class="dt-step-tag">Validate & iterate</div></div>
+  </div>
+</div>
+
+<!-- IMPACT COUNTERS -->
+<div class="impact" id="impact" aria-label="Key impact metrics">
+  <div class="impact-grid">
+    <div class="text-center"><span class="impact-icon" aria-hidden="true">👩‍🎓</span><span class="impact-num" data-target="200">0</span><span class="impact-label">Students Mentored</span></div>
+    <div class="text-center"><span class="impact-icon" aria-hidden="true">🚀</span><span class="impact-num" data-target="12">0</span><span class="impact-label">Startups Incubated</span></div>
+    <div class="text-center"><span class="impact-icon" aria-hidden="true">📄</span><span class="impact-num" data-target="18">0</span><span class="impact-label">Publications</span></div>
+    <div class="text-center"><span class="impact-icon" aria-hidden="true">🌍</span><span class="impact-num" data-target="40">0</span><span class="impact-label">Workshops Conducted</span></div>
+    <div class="text-center"><span class="impact-icon" aria-hidden="true">📚</span><span class="impact-num" data-target="320">0</span><span class="impact-label">Research Citations</span></div>
+    <div class="text-center"><span class="impact-icon" aria-hidden="true">🏢</span><span class="impact-num" data-target="25">0</span><span class="impact-label">Industry Clients</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Educator. Innovator. Catalyst.</h2>
+      <div class="divider"></div>
+      <blockquote class="about-quote">"The best innovations don't begin with technology — they begin with listening."</blockquote>
+      <p class="about-text">Dr. Priya Mehta is a Professor of Innovation and Design Thinking at the Department of Computer Science Engineering, with over 15 years of experience bridging academia and industry. She leads innovation cells, mentors student startups, and consults with Fortune 500 companies on human-centered transformation.</p>
+      <p class="about-text">Her work integrates Design Thinking methodology with AI-driven tools, Agile frameworks, and entrepreneurship ecosystems — empowering next-generation problem-solvers to create real-world impact.</p>
+      <ul class="philosophy-list" aria-label="Teaching philosophy">
+        <li>No prototype is built before real conversations with real people</li>
+        <li>Failure is curriculum — embrace it, document it, learn from it</li>
+        <li>Empathy is not a feeling; it's a rigorous research practice</li>
+        <li>The best ideas come from diverse teams, not lone geniuses</li>
+      </ul>
+      <div class="failure-box" role="note">
+        <div class="fb-label">⚠️ A Lesson That Changed Everything</div>
+        <p>In 2016, an early-stage edtech startup I mentored — one I believed in deeply — failed after six months of development. The product was technically impressive but users simply didn't need it the way we imagined. We had skipped genuine user validation and built what we <em>assumed</em> was needed. That painful pivot reshaped my entire approach: I now insist that no prototype is built before real conversations with real people. Failure is the curriculum we don't plan for, but can't afford to ignore.</p>
+      </div>
+      <a href="#" class="cv-download" onclick="downloadCV(event)" aria-label="Download academic CV">📄 Download Full Academic CV</a>
+    </div>
+    <div>
+      <div class="section-label" style="color:var(--gold)">Academic Journey</div>
+      <div class="divider" style="background:var(--gold)"></div>
+      <div class="about-timeline reveal" aria-label="Academic timeline">
+        <div class="timeline-item"><div class="tl-year">2024</div><div class="tl-content"><strong>Professor & Innovation Chair</strong><span>Dept. of CSE · Ongoing · AICTE Best Educator Award</span></div></div>
+        <div class="timeline-item"><div class="tl-year">2022</div><div class="tl-content"><strong>DST Research Grant — ₹18 Lakhs</strong><span>AI-Assisted Design Thinking Feedback Tool (2022–2024)</span></div></div>
+        <div class="timeline-item"><div class="tl-year">2020</div><div class="tl-content"><strong>PhD in Human-Computer Interaction</strong><span>IIT Bombay · Research lab defunded in Year 3 — required full methodological pivot, a formative challenge that deepened my understanding of adaptive research.</span></div></div>
+        <div class="timeline-item"><div class="tl-year">2018</div><div class="tl-content"><strong>Associate Professor & IDEA Cell Founder</strong><span>Started Innovation Cell with zero funding — first cohort ran from a borrowed classroom with printed sticky notes.</span></div></div>
+        <div class="timeline-item"><div class="tl-year">2015</div><div class="tl-content"><strong>Design Thinking Certification</strong><span>Stanford d.school, California</span></div></div>
+        <div class="timeline-item"><div class="tl-year">2010</div><div class="tl-content"><strong>M.Tech · Computer Science</strong><span>NIT Surathkal · Gold Medalist</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise">
+  <div class="section-header reveal">
+    <div class="section-label">Areas of Expertise</div>
+    <h2 class="section-title">Where Knowledge Meets Practice</h2>
+    <div class="divider"></div>
+    <p class="section-sub">A multi-disciplinary toolkit built across 15 years of teaching, research, and industry collaboration.</p>
+  </div>
+  <div class="expertise-grid">
+    <div class="exp-card reveal">
+      <div class="exp-icon" aria-hidden="true">🎯</div>
+      <div class="exp-title">Design Thinking</div>
+      <div class="exp-desc">End-to-end DT facilitation — Empathize, Define, Ideate, Prototype, Test — applied across education, healthcare, and enterprise environments.</div>
+      <div class="exp-tools"><span class="exp-tool">Stanford d.school</span><span class="exp-tool">IDEO methods</span><span class="exp-tool">Journey Mapping</span></div>
+    </div>
+    <div class="exp-card reveal">
+      <div class="exp-icon" aria-hidden="true">🤖</div>
+      <div class="exp-title">AI Integration</div>
+      <div class="exp-desc">Embedding AI tools into innovation workflows, design sprints, and product development pipelines for smarter, more ethical outcomes.</div>
+      <div class="exp-tools"><span class="exp-tool">NLP / LLMs</span><span class="exp-tool">AI-UX Design</span><span class="exp-tool">Responsible AI</span></div>
+    </div>
+    <div class="exp-card reveal">
+      <div class="exp-icon" aria-hidden="true">🚀</div>
+      <div class="exp-title">Entrepreneurship</div>
+      <div class="exp-desc">Building startup ecosystems from ground up — ideation to incubation, investor pitching, and market entry strategy.</div>
+      <div class="exp-tools"><span class="exp-tool">Lean Canvas</span><span class="exp-tool">PMF Validation</span><span class="exp-tool">Pitch Coaching</span></div>
+    </div>
+    <div class="exp-card reveal">
+      <div class="exp-icon" aria-hidden="true">🧠</div>
+      <div class="exp-title">Innovation Strategy</div>
+      <div class="exp-desc">Designing innovation labs, hackathons, and organizational transformation programs for institutions and corporates alike.</div>
+      <div class="exp-tools"><span class="exp-tool">Design Sprints</span><span class="exp-tool">Innovation Labs</span><span class="exp-tool">Hackathons</span></div>
+    </div>
+    <div class="exp-card reveal">
+      <div class="exp-icon" aria-hidden="true">📊</div>
+      <div class="exp-title">UX Research</div>
+      <div class="exp-desc">User interviews, ethnographic research, journey mapping, and usability testing methodologies at scale.</div>
+      <div class="exp-tools"><span class="exp-tool">Contextual Inquiry</span><span class="exp-tool">Usability Testing</span><span class="exp-tool">Figma</span></div>
+    </div>
+    <div class="exp-card reveal">
+      <div class="exp-icon" aria-hidden="true">🤝</div>
+      <div class="exp-title">Consulting & Advisory</div>
+      <div class="exp-desc">Strategic advisory to startups and SMEs on product-market fit, design processes, and digital transformation roadmaps.</div>
+      <div class="exp-tools"><span class="exp-tool">Startups</span><span class="exp-tool">Enterprise</span><span class="exp-tool">Govt. Bodies</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES TAUGHT -->
+<section class="courses" id="courses">
+  <div class="section-header reveal">
+    <div class="section-label">Academic Teaching</div>
+    <h2 class="section-title">Courses Taught</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Courses designed and delivered across B.Tech, M.Tech, and MBA programs — blending theory with hands-on studio practice.</p>
+  </div>
+  <div class="courses-grid">
+    <div class="course-card reveal"><span class="course-sem">UG · Sem VI</span><div><div class="course-name">Design Thinking & Innovation</div><div class="course-meta">CSE Dept · 4 Credits · 120 students/batch</div></div></div>
+    <div class="course-card reveal"><span class="course-sem">UG · Sem III</span><div><div class="course-name">Human-Computer Interaction</div><div class="course-meta">CSE Dept · 3 Credits · Core curriculum</div></div></div>
+    <div class="course-card reveal"><span class="course-sem">PG · Sem II</span><div><div class="course-name">AI Ethics & Responsible Design</div><div class="course-meta">M.Tech CSE · Elective · 2 Credits</div></div></div>
+    <div class="course-card reveal"><span class="course-sem">MBA</span><div><div class="course-name">Innovation & Entrepreneurship</div><div class="course-meta">Management Institute · 3 Credits</div></div></div>
+    <div class="course-card reveal"><span class="course-sem">UG · Sem I</span><div><div class="course-name">Engineering Design Studio</div><div class="course-meta">All Depts · DT-first first-year experience</div></div></div>
+    <div class="course-card reveal"><span class="course-sem">FDP</span><div><div class="course-name">DT Pedagogy for Educators</div><div class="course-meta">AICTE FDP · 5 days · 150 faculty nationally</div></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background:var(--paper)">
+  <div class="section-header reveal">
+    <div class="section-label">Projects & Initiatives</div>
+    <h2 class="section-title">Impact Through Action</h2>
+    <div class="divider"></div>
+    <p class="section-sub">From funded research to grassroots innovation — a portfolio of work that creates real change.</p>
+  </div>
+  <div class="projects-grid">
+    <div class="proj-card reveal" onclick="openProjectModal(0)" role="button" tabindex="0" aria-label="View IDEA Cell case study">
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#c8522a18,#d4a84b38)" aria-hidden="true">🏗️<span class="proj-impact-badge">12 funded prototypes</span></div>
+      <div class="proj-body"><div class="proj-cat">Innovation Ecosystem</div><div class="proj-title">IDEA Cell — College Innovation Hub</div><div class="proj-desc">Founded and directed a 200+ student innovation cell with 12 funded prototypes, 3 patent filings, and 2 incubated startups in 2 years.</div><button class="proj-btn">View Case Study →</button></div>
+    </div>
+    <div class="proj-card reveal" onclick="openProjectModal(1)" role="button" tabindex="0" aria-label="View Rural EdTech case study">
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#2a5cc818,#4b8ad438)" aria-hidden="true">🌍<span class="proj-impact-badge">3 schools deployed</span></div>
+      <div class="proj-body"><div class="proj-cat">Social Impact</div><div class="proj-title">Rural EdTech Design Sprint</div><div class="proj-desc">Led a 5-day DT sprint with 40 students to design offline-first educational tools for low-connectivity rural classrooms.</div><button class="proj-btn">View Case Study →</button></div>
+    </div>
+    <div class="proj-card reveal" onclick="openProjectModal(2)" role="button" tabindex="0" aria-label="View AI feedback tool case study">
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#2ac87818,#4bd4a038)" aria-hidden="true">🤖<span class="proj-impact-badge">₹18L DST Grant</span></div>
+      <div class="proj-body"><div class="proj-cat">Research Project</div><div class="proj-title">AI-Assisted Design Feedback Tool</div><div class="proj-desc">DST-funded NLP tool providing real-time feedback on student DT artifacts. Patent filed. Under CHI 2025 review.</div><button class="proj-btn">View Case Study →</button></div>
+    </div>
+    <div class="proj-card reveal" onclick="openProjectModal(3)" role="button" tabindex="0" aria-label="View MedPlus case study">
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#c82a7818,#d44b8a38)" aria-hidden="true">🏥<span class="proj-impact-badge">-23% wait time</span></div>
+      <div class="proj-body"><div class="proj-cat">Industry Collaboration</div><div class="proj-title">Healthcare UX Overhaul — MedPlus</div><div class="proj-desc">Redesigned patient intake and triage flows using DT. Reduced average patient wait time by 23% across 14 clinics.</div><button class="proj-btn">View Case Study →</button></div>
+    </div>
+    <div class="proj-card reveal" onclick="openProjectModal(4)" role="button" tabindex="0" aria-label="View curriculum case study">
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#7ac82a18,#a4d44b38)" aria-hidden="true">🎓<span class="proj-impact-badge">1,200+ students/yr</span></div>
+      <div class="proj-body"><div class="proj-cat">Curriculum Design</div><div class="proj-title">DT-First Engineering Curriculum</div><div class="proj-desc">Redesigned the first-year engineering experience around DT principles across 4 departments, now a national best practice.</div><button class="proj-btn">View Case Study →</button></div>
+    </div>
+    <div class="proj-card reveal" onclick="openProjectModal(5)" role="button" tabindex="0" aria-label="View SIH case study">
+      <div class="proj-thumb" style="background:linear-gradient(135deg,#c8a82a18,#d4c44b38)" aria-hidden="true">🏆<span class="proj-impact-badge">National winner 2023</span></div>
+      <div class="proj-body"><div class="proj-cat">Mentorship</div><div class="proj-title">Smart India Hackathon — 4x Finalist Teams</div><div class="proj-desc">Mentored 4 teams to SIH finals over 3 years; 1 team won national grand prize in EdTech category (2023).</div><button class="proj-btn">View Case Study →</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" style="background:#faf7f0">
+  <div class="section-header reveal">
+    <div class="section-label">Research & Publications</div>
+    <h2 class="section-title">Contributing to Knowledge</h2>
+    <div class="divider"></div>
+    <p class="section-sub">18 publications across journals, conferences, and book chapters. 320+ Scopus citations. 1 patent filed.</p>
+  </div>
+  <div class="research-list">
+    <div class="research-item reveal"><div class="res-type">📄 Journal Paper · Scopus Indexed</div><div class="res-title">Integrating Design Thinking in Engineering Education: A Longitudinal Study of Student Innovation Outcomes</div><div class="res-meta">Journal of Engineering Education, Vol. 42, 2024 · Co-authored with Dr. R. Sharma, IIT Delhi · <strong>42 citations</strong></div></div>
+    <div class="research-item reveal"><div class="res-type">📄 Conference Paper · CHI 2023 · Best Paper Honorable Mention</div><div class="res-title">Empathy Maps as Cognitive Scaffolds: How Visual Tools Shape Problem Framing in Student Design Teams</div><div class="res-meta">ACM CHI 2023, Hamburg, Germany · 78 citations</div></div>
+    <div class="research-item reveal"><div class="res-type">📚 Book Chapter · Springer 2023</div><div class="res-title">Human-Centered AI: Designing Intelligent Systems with the User at the Core</div><div class="res-meta">In: Responsible AI in Practice, Springer, 2023 · ISBN 978-3-030-XXXXX · 35 citations</div></div>
+    <div class="research-item reveal"><div class="res-type">🔬 Patent Filed · 2023</div><div class="res-title">AI-Driven Prototype Evaluation System for Design Thinking Education Environments</div><div class="res-meta">Indian Patent Application No. 202321045XXX · Under Examination · Co-inventors: Dr. Mehta, Ravi Kumar (PhD Scholar)</div></div>
+    <div class="research-item reveal"><div class="res-type">📄 Journal Paper · UGC Care · 2022</div><div class="res-title">From Classroom to Startup: Tracing the Innovation Trajectory of Design Thinking Graduates</div><div class="res-meta">Innovation & Education Journal, Vol. 8, 2022 · 29 citations</div></div>
+    <div class="research-item reveal"><div class="res-type">📄 Under Review · CHI 2025</div><div class="res-title">Automated Feedback for Design Artifacts: NLP Rubric Scoring in Classroom Settings</div><div class="res-meta">Submitted January 2025 · DST-funded research · n=120 student pilot</div></div>
+  </div>
+  <a href="#" class="scholar-link" aria-label="View Google Scholar profile">🎓 View Full Profile on Google Scholar →</a>
+</section>
+
+<!-- WORKSHOPS -->
+<section class="workshops" id="workshops">
+  <div class="section-header reveal">
+    <div class="section-label">Workshops & Training</div>
+    <h2 class="section-title">Spreading the DT Mindset</h2>
+    <div class="divider"></div>
+    <p class="section-sub">From half-day sprints to multi-week corporate transformation programs — facilitated across India and internationally.</p>
+  </div>
+  <div class="ws-grid">
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-corp">Corporate</span><div class="ws-org">NASSCOM · Bangalore</div><div class="ws-title">Design Thinking for Product Managers</div><div class="ws-meta">2-day intensive · 120 participants · 2024</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-intl">Academic</span><div class="ws-org">IIM Ahmedabad</div><div class="ws-title">Innovation Leadership for MBA Students</div><div class="ws-meta">4-session series · 80 students · 2023</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-corp">Corporate</span><div class="ws-org">Tata Consultancy Services</div><div class="ws-title">Human-Centered Digital Transformation</div><div class="ws-meta">Corporate workshop · 200 employees · 2023</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-govt">Govt / FDP</span><div class="ws-org">AICTE — National FDP</div><div class="ws-title">Design Thinking Pedagogy for Educators</div><div class="ws-meta">5-day FDP · 150 faculty across India · 2022</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-intl">Keynote</span><div class="ws-org">TEDx COEP Pune</div><div class="ws-title">Speaker: "Why Empathy is the New Superpower"</div><div class="ws-meta">Keynote · 500+ audience · 50K+ YouTube views · 2022</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-govt">Government</span><div class="ws-org">Maharashtra State Govt.</div><div class="ws-title">DT for Public Service Innovation</div><div class="ws-meta">Policy design sprint · 40 IAS officers · 2021</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-corp">Corporate</span><div class="ws-org">Infosys Digital · Pune</div><div class="ws-title">UX Thinking for Software Engineers</div><div class="ws-meta">1-day sprint · 80 participants · 2021</div></div>
+    <div class="ws-card reveal"><span class="ws-tag ws-tag-intl">International</span><div class="ws-org">Asia DT Summit · Singapore</div><div class="ws-title">Scaling DT in Engineering Institutions</div><div class="ws-meta">Conference presentation · 2020</div></div>
+  </div>
+</section>
+
+<!-- CONSULTANCY -->
+<section class="consultancy" id="consultancy" style="background:var(--paper)">
+  <div class="section-header reveal">
+    <div class="section-label">Consulting & Advisory</div>
+    <h2 class="section-title">Turning Strategy into Solutions</h2>
+    <div class="divider"></div>
+    <p class="consultancy-intro section-sub">Beyond the classroom, I work directly with organizations — from seed-stage startups to large enterprises — to design better products, processes, and innovation cultures. Every engagement is grounded in the same principle: understand people first, then build.</p>
+  </div>
+  <div class="consultancy-grid">
+    <div class="consult-card reveal"><span class="consult-icon" aria-hidden="true">🚀</span><div class="consult-title">Startup Mentorship</div><div class="consult-desc">End-to-end guidance for early-stage founders — validating ideas through user research, building MVP roadmaps, and preparing for investor pitches. 12+ startups supported.</div><span class="consult-outcome">✓ Outcome: Faster PMF, stronger pitches</span></div>
+    <div class="consult-card reveal"><span class="consult-icon" aria-hidden="true">🏢</span><div class="consult-title">Corporate Innovation Programs</div><div class="consult-desc">Custom innovation sprints and design thinking workshops for enterprise teams. Break siloed thinking, run structured ideation, and build repeatable innovation processes.</div><span class="consult-outcome">✓ Outcome: Culture shift, faster ideation</span></div>
+    <div class="consult-card reveal"><span class="consult-icon" aria-hidden="true">🔍</span><div class="consult-title">UX Research Consulting</div><div class="consult-desc">Deep-dive user research engagements — contextual inquiry, usability testing, journey mapping, and synthesis workshops. Healthcare, fintech, and education clients across India.</div><span class="consult-outcome">✓ Outcome: Validated insights, less redesign</span></div>
+    <div class="consult-card reveal"><span class="consult-icon" aria-hidden="true">🤖</span><div class="consult-title">AI Integration Advisory</div><div class="consult-desc">Responsibly embedding AI into product experiences — chatbot UX, recommendation systems, and AI-assisted design tools. Focus on human oversight, transparency, and adoption.</div><span class="consult-outcome">✓ Outcome: Ethical AI, better user trust</span></div>
+  </div>
+  <div class="consult-cta reveal">
+    <h3>Ready to Solve Something Meaningful?</h3>
+    <p>Whether you're a founder with a hairy problem, an enterprise team stuck in old patterns, or an institution building an innovation culture — let's talk.</p>
+    <button class="btn btn-gold" onclick="openBookingModal()" aria-label="Book a consultation">📅 Book a Consultation</button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="mentorship" style="background:#faf7f0">
+  <div class="section-header reveal">
+    <div class="section-label">Mentorship & Impact</div>
+    <h2 class="section-title">Voices of the Journey</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal"><div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="testi-quote">Dr. Mehta's DT workshop completely changed how our team approaches product development. We launched our MVP in 6 weeks instead of 6 months.</p><div class="testi-author"><strong>Ankit Joshi</strong><span>Co-Founder, EduLeap · Startup Mentee</span></div></div>
+    <div class="testi-card reveal"><div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="testi-quote">She doesn't just teach Design Thinking — she embodies it. Every session feels like a conversation, not a lecture. My startup wouldn't exist without her guidance.</p><div class="testi-author"><strong>Sneha Kulkarni</strong><span>CEO, GreenTrace · Alumni 2022</span></div></div>
+    <div class="testi-card reveal"><div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="testi-quote">Priya facilitated a transformation workshop for our product team that generated more actionable insights in 2 days than months of internal brainstorming had.</p><div class="testi-author"><strong>Vikram Nair</strong><span>VP Product, Infosys Digital</span></div></div>
+    <div class="testi-card reveal"><div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="testi-quote">The pre-hackathon DT bootcamp was transformative. We didn't just learn techniques — we fundamentally changed how we frame problems. SIH Grand Prize was the result.</p><div class="testi-author"><strong>Rohan Desai</strong><span>Team Lead, SIH 2023 National Winners · CSE Batch 2024</span></div></div>
+  </div>
+</section>
+
+<!-- MEDIA & AWARDS -->
+<section class="media" id="media">
+  <div class="section-header reveal">
+    <div class="section-label">Recognition & Media</div>
+    <h2 class="section-title">Awards & Achievements</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="awards-grid">
+    <div class="award-item reveal"><div class="award-icon" aria-hidden="true">🏅</div><div><div class="award-title">Best Educator Award</div><div class="award-body">AICTE National Awards for Excellence in Education, 2024</div></div></div>
+    <div class="award-item reveal"><div class="award-icon" aria-hidden="true">⭐</div><div><div class="award-title">Top 40 Under 40 Innovators</div><div class="award-body">Silicon India Education Magazine, 2023</div></div></div>
+    <div class="award-item reveal"><div class="award-icon" aria-hidden="true">🔬</div><div><div class="award-title">DST Research Grant</div><div class="award-body">₹18 Lakhs for AI-assisted DT Research, 2022–2024</div></div></div>
+    <div class="award-item reveal"><div class="award-icon" aria-hidden="true">🌐</div><div><div class="award-title">Featured in The Hindu</div><div class="award-body">"How Design Thinking is Reshaping Engineering Education" · 2023</div></div></div>
+    <div class="award-item reveal"><div class="award-icon" aria-hidden="true">🎤</div><div><div class="award-title">TEDx Speaker</div><div class="award-body">TEDx COEP Pune 2022 · 50,000+ YouTube views</div></div></div>
+    <div class="award-item reveal"><div class="award-icon" aria-hidden="true">🏆</div><div><div class="award-title">Innovation Champion</div><div class="award-body">National Innovation Foundation Recognition, 2021</div></div></div>
+  </div>
+
+  <!-- TEDx Video Placeholder -->
+  <div class="tedx-wrap reveal" onclick="openTEDxModal()" role="button" tabindex="0" aria-label="Watch TEDx Talk: Why Empathy is the New Superpower">
+    <div class="tedx-thumb">
+      <div class="tedx-play" aria-hidden="true">▶</div>
+      <span style="font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.7">TEDx Talk</span>
+    </div>
+    <div class="tedx-info">
+      <div class="tedx-title">Why Empathy is the New Superpower</div>
+      <div class="tedx-meta">TEDx COEP Pune · 2022 · <span class="tedx-views">50,000+ views</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" style="background:var(--paper)">
+  <div class="section-header reveal">
+    <div class="section-label">Blog & Thought Leadership</div>
+    <h2 class="section-title">Ideas Worth Sharing</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Writing on design thinking, innovation pedagogy, AI, and the future of engineering education.</p>
+  </div>
+  <div class="blog-grid">
+    <div class="blog-card reveal" onclick="openBlogModal(0)" role="button" tabindex="0" aria-label="Read: Why How Might We is the Most Powerful Question">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,rgba(212,168,75,.18),rgba(200,82,42,.7))" aria-hidden="true">💡</div>
+      <div class="blog-body"><div class="blog-tag">Design Thinking</div><div class="blog-title">Why "How Might We" is the Most Powerful Question in Innovation</div><div class="blog-meta">March 2025 · 8 min read</div><div class="blog-read-more">Read Article →</div></div>
+    </div>
+    <div class="blog-card reveal" onclick="openBlogModal(1)" role="button" tabindex="0" aria-label="Read: AI Won't Replace Empathy">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,rgba(80,140,220,.15),rgba(80,140,220,.5))" aria-hidden="true">🤖</div>
+      <div class="blog-body"><div class="blog-tag">AI + Design</div><div class="blog-title">AI Won't Replace Empathy — But It Will Amplify It</div><div class="blog-meta">January 2025 · 6 min read</div><div class="blog-read-more">Read Article →</div></div>
+    </div>
+    <div class="blog-card reveal" onclick="openBlogModal(2)" role="button" tabindex="0" aria-label="Read: Future Skills for Engineers">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,rgba(42,180,80,.12),rgba(42,180,80,.45))" aria-hidden="true">🎓</div>
+      <div class="blog-body"><div class="blog-tag">Education</div><div class="blog-title">Future Skills: What Every Engineer Needs That No Algorithm Can Teach</div><div class="blog-meta">November 2024 · 10 min read</div><div class="blog-read-more">Read Article →</div></div>
+    </div>
+    <div class="blog-card reveal" onclick="openBlogModal(3)" role="button" tabindex="0" aria-label="Read: From Prototype to Product">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,rgba(180,80,180,.12),rgba(180,80,180,.45))" aria-hidden="true">🚀</div>
+      <div class="blog-body"><div class="blog-tag">Entrepreneurship</div><div class="blog-title">From Prototype to Product: The 3 Pivots Every Student Startup Must Make</div><div class="blog-meta">September 2024 · 7 min read</div><div class="blog-read-more">Read Article →</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-grid">
+    <div>
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Let's Build Something Meaningful</h2>
+      <div class="divider"></div>
+      <div class="contact-info">
+        <p>Whether you're looking to collaborate on research, book a workshop, explore consulting opportunities, or simply connect — I'd love to hear from you. I respond to all inquiries within 2 business days.</p>
+      </div>
+      <div class="contact-detail">
+        <div class="cd-item">📍 Pune, Maharashtra, India</div>
+        <div class="cd-item">✉️ <a href="mailto:priya.mehta@university.ac.in">priya.mehta@university.ac.in</a></div>
+        <div class="cd-item">🔗 <a href="#" aria-label="LinkedIn profile">linkedin.com/in/drpriyamehta</a></div>
+        <div class="cd-item">🎓 <a href="#" aria-label="Google Scholar">Google Scholar Profile</a></div>
+        <div class="cd-item">📞 Office hours: Mon–Thu, 10am–5pm IST</div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-btn" aria-label="LinkedIn">🔗 LinkedIn</a>
+        <a href="#" class="social-btn" aria-label="Twitter/X">🐦 Twitter/X</a>
+        <a href="#" class="social-btn" aria-label="Medium blog">📝 Medium</a>
+        <a href="#" class="social-btn" aria-label="YouTube channel">▶ YouTube</a>
+        <a href="#" class="social-btn" aria-label="ORCID profile">🆔 ORCID</a>
+      </div>
+    </div>
+    <div>
+      <!-- Honeypot -->
+      <input type="text" class="hp-field" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+      <div class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cf-name">Your Name *</label>
+            <input type="text" id="cf-name" placeholder="Full Name" autocomplete="name"/>
+            <span class="form-error" id="err-name" role="alert">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="cf-email">Email *</label>
+            <input type="email" id="cf-email" placeholder="your@email.com" autocomplete="email"/>
+            <span class="form-error" id="err-email" role="alert">Please enter a valid email.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cf-org">Organization</label>
+          <input type="text" id="cf-org" placeholder="Company / Institution" autocomplete="organization"/>
+        </div>
+        <div class="form-group">
+          <label for="cf-purpose">Purpose of Contact *</label>
+          <select id="cf-purpose">
+            <option value="">Select a purpose</option>
+            <option>Workshop / Training</option>
+            <option>Research Collaboration</option>
+            <option>Consulting / Advisory</option>
+            <option>Speaking Engagement</option>
+            <option>Student / Academic Inquiry</option>
+            <option>Media / Press</option>
+            <option>Other</option>
+          </select>
+          <span class="form-error" id="err-purpose" role="alert">Please select a purpose.</span>
+        </div>
+        <div class="form-group">
+          <label for="cf-message">Message *</label>
+          <textarea id="cf-message" rows="4" placeholder="Tell me about your project or inquiry..."></textarea>
+          <span class="form-error" id="err-message" role="alert">Please enter your message (at least 10 characters).</span>
+        </div>
+        <div class="form-submit">
+          <span class="form-success" id="formSuccess" role="status" aria-live="polite">✓ Message sent! I'll respond within 2 business days.</span>
+          <button class="btn" type="button" id="contactSubmitBtn" onclick="submitContactForm()">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Dr. Priya Mehta · All rights reserved · Dept. of CSE, Pune · <a href="mailto:priya.mehta@university.ac.in">priya.mehta@university.ac.in</a> · Designed with <span>❤</span> and Design Thinking</p>
+</footer>
+
+<!-- Back to top -->
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<!-- ===== PROJECT MODAL ===== -->
+<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+  <div class="modal">
+    <div class="modal-header">
+      <button class="modal-close" onclick="closeModal('projectModal')" aria-label="Close">✕</button>
+      <div class="modal-tag" id="pmTag"></div>
+      <h2 class="modal-title" id="projectModalTitle"></h2>
+      <div class="modal-meta" id="pmMeta"></div>
+    </div>
+    <div class="modal-body" id="pmBody"></div>
+  </div>
+</div>
+
+<!-- ===== BLOG MODAL ===== -->
+<div class="modal-overlay" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="blogModalTitle">
+  <div class="modal">
+    <div class="modal-header">
+      <button class="modal-close" onclick="closeModal('blogModal')" aria-label="Close">✕</button>
+      <div class="modal-tag" id="bmTag"></div>
+      <h2 class="modal-title" id="blogModalTitle"></h2>
+      <div class="modal-meta" id="bmMeta"></div>
+    </div>
+    <div class="modal-body" id="bmBody"></div>
+  </div>
+</div>
+
+<!-- ===== BOOKING MODAL ===== -->
+<div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+  <div class="modal" style="max-width:520px">
+    <div class="modal-header">
+      <button class="modal-close" onclick="closeModal('bookingModal')" aria-label="Close">✕</button>
+      <div class="modal-tag">Consulting</div>
+      <h2 class="modal-title" id="bookingModalTitle">Book a Consultation</h2>
+      <div class="modal-meta">Free 30-minute discovery call · Response within 48 hours</div>
+    </div>
+    <div class="modal-body">
+      <div id="bookingFormWrap">
+        <div class="booking-form" id="bookingForm">
+          <div class="form-group">
+            <label for="bk-name">Your Name *</label>
+            <input type="text" id="bk-name" placeholder="Full Name" autocomplete="name"/>
+          </div>
+          <div class="form-group">
+            <label for="bk-email">Email *</label>
+            <input type="email" id="bk-email" placeholder="your@email.com" autocomplete="email"/>
+          </div>
+          <div class="form-group">
+            <label for="bk-org">Organization *</label>
+            <input type="text" id="bk-org" placeholder="Company / Institution / Startup" autocomplete="organization"/>
+          </div>
+          <div class="form-group">
+            <label for="bk-type">Consulting Type *</label>
+            <select id="bk-type">
+              <option value="">Select service</option>
+              <option>Startup Mentorship</option>
+              <option>Corporate Innovation Program</option>
+              <option>UX Research Consulting</option>
+              <option>AI Integration Advisory</option>
+              <option>Workshop / Training</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bk-date">Preferred Date *</label>
+            <input type="date" id="bk-date"/>
+          </div>
+          <div class="form-group">
+            <label for="bk-brief">Brief on Your Challenge</label>
+            <textarea id="bk-brief" rows="3" placeholder="Describe what you're working on or struggling with..."></textarea>
+          </div>
+          <button class="btn" type="button" onclick="submitBooking()" style="width:100%;justify-content:center">Confirm Booking Request</button>
+        </div>
+      </div>
+      <div class="booking-success" id="bookingSuccess">
+        <div class="success-icon">✅</div>
+        <h3>Consultation Requested!</h3>
+        <p>Thank you! I'll review your request and reach out within 48 hours to confirm the session details.</p>
+        <button class="btn btn-ghost" onclick="closeModal('bookingModal')" style="margin-top:1.2rem;color:var(--ink);border-color:var(--border)">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TEDX MODAL ===== -->
+<div class="modal-overlay" id="tedxModal" role="dialog" aria-modal="true" aria-labelledby="tedxModalTitle">
+  <div class="modal" style="max-width:600px;background:#000">
+    <div class="modal-header" style="background:#111;border-color:#333;padding:1rem 1.4rem">
+      <button class="modal-close" onclick="closeModal('tedxModal')" aria-label="Close" style="color:#aaa">✕</button>
+      <h2 class="modal-title" id="tedxModalTitle" style="color:#fff;font-size:1.1rem">"Why Empathy is the New Superpower" — TEDx COEP Pune 2022</h2>
+    </div>
+    <div class="modal-body" style="padding:0">
+      <div style="background:#1a1a1a;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;color:#ccc">
+        <div style="font-size:3rem">🎬</div>
+        <p style="text-align:center;font-size:.9rem;max-width:280px;line-height:1.6">TEDx video would embed here via YouTube or TED.com iframe in the live deployment</p>
+        <a href="#" class="btn btn-sm" style="font-size:.78rem">▶ Watch on YouTube</a>
+      </div>
+      <div style="padding:1.2rem;background:#111;color:#999;font-size:.8rem;text-align:center">TEDx COEP Pune · 2022 · 50,000+ views · <span style="color:var(--gold)">50K+ views</span></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===== DATA =====
+const projects=[
+  {tag:"Innovation Ecosystem",title:"IDEA Cell — College Innovation Hub",meta:"Founded 2018 · Ongoing · College CSE Department",problem:"Students had no structured space or support system to turn their ideas into real products. Course projects stayed theoretical, and entrepreneurial energy dissipated after graduation.",stages:[{label:"Empathize",content:"Interviewed 30+ students, faculty, and alumni. Discovered that 78% of students had product ideas but didn't know where to start. Fear of failure and lack of mentorship were top blockers."},{label:"Define",content:"HMW: 'How might we create a low-pressure, resource-rich environment where students can prototype real ideas with expert guidance?'"},{label:"Ideate",content:"Ran 3 brainstorming sessions with 20 volunteers. Explored 40+ ideas across co-working spaces, funding models, mentor networks, and structured sprint formats."},{label:"Prototype",content:"Launched with a borrowed seminar room, 2 industry mentors, and 15 founding students. First prototype: a weekly 'idea clinic' — no funding required."},{label:"Test",content:"After semester 1, 82% retention. Key feedback: students wanted more industry connections. Pivoted to bring startup founders as guest mentors."}],outcome:"Today IDEA Cell has 200+ active members, 12 funded prototypes, 3 patent filings, 2 incubated startups. Budget grew from ₹0 (donated materials) to ₹6 lakhs via DST and alumni grants.",future:"Phase 3 targets national network of IDEA Cells across 10 institutions by 2026."},
+  {tag:"Social Impact",title:"Rural EdTech Design Sprint",meta:"2022 · 5-Day Sprint · 3 Partner Schools in Maharashtra",problem:"EdTech solutions built for urban classrooms consistently failed in rural settings — poor connectivity, device scarcity, and language barriers made digital tools inaccessible for 260M+ rural Indian students.",stages:[{label:"Empathize",content:"40 students traveled to 3 villages near Satara. Conducted 25 interviews. Key finding: intermittent electricity was the primary constraint, not just internet."},{label:"Define",content:"'Rural government school teachers need offline, low-power educational tools that work within a 40-minute class period with minimal training.'"},{label:"Ideate",content:"Crazy 8 generated 64 concepts. Narrowed to 5: SMS quizzes, printed QR worksheets, audio-first lessons, offline tablet bundles, peer-teaching kits."},{label:"Prototype",content:"Built paper-prototype lesson kits and a basic offline APK with curriculum for grades 6–8 math. Tested across 2 classrooms over 3 days."},{label:"Test",content:"Students scored 31% higher vs traditional chalk-and-talk. Teachers rated ease-of-use 4.2/5. Critique: content needed local language support."}],outcome:"Pilot deployed in 3 schools. Partnership formed with state education board for Phase 2. Students filed CSIR grant for scaling.",future:"Phase 2 adds Marathi/Hindi language support and solar-powered charging units. CSIR grant application pending."},
+  {tag:"Research Project",title:"AI-Assisted Design Feedback Tool",meta:"DST-Funded · 2022–2024 · ₹18 Lakh Grant",problem:"DT instructors can't give personalized feedback to 60+ students submitting empathy maps and journey maps at scale. Quality feedback takes hours per class.",stages:[{label:"Empathize",content:"Surveyed 12 DT educators across 6 institutions. All cited 'feedback bottleneck' as the #1 barrier. Students waited 2 weeks for feedback — losing momentum."},{label:"Define",content:"'Educators need an AI co-pilot that assesses design artifacts for completeness, insight depth, and user-centricity — giving students immediate, constructive feedback.'"},{label:"Ideate",content:"Explored NLP rubric scoring, GPT-based critique generation, peer feedback with AI moderation, and explainability features."},{label:"Prototype",content:"Web tool where students upload text/image artifacts. NLP model trained on 500+ annotated DT artifacts provides rubric-based scores and suggestions."},{label:"Test",content:"Piloted with 3 batches (n=120). Instructor-AI agreement: 74%. Student satisfaction: 3.9/5. Currently refining explainability layer."}],outcome:"Patent filed. Paper under CHI 2025 review. Tool being evaluated for Moodle LMS integration by 2 partner institutions.",future:"Next version will support multimodal inputs (sketches, sticky note photos) and support 5 Indian languages."},
+  {tag:"Industry Collaboration",title:"Healthcare UX Overhaul — MedPlus",meta:"2023 · 8-Week Engagement · Hyderabad",problem:"MedPlus's patient intake system caused average wait times of 37 minutes. Staff were overwhelmed, patients frustrated, and triage created bottlenecks at peak hours.",stages:[{label:"Empathize",content:"Shadowed staff 3 days across 2 clinics. Interviewed 18 patients and 9 staff. Mapped the complete patient journey: 12 touchpoints, 4 handoffs, 3 system logins."},{label:"Define",content:"'Intake staff need a single, fast-loading interface that captures patient data, flags urgency, and auto-routes — trainable in under 30 minutes.'"},{label:"Ideate",content:"Workshop with 8 MedPlus staff generated 50 ideas. Voted on top 5: unified intake form, urgency auto-flag, SMS pre-registration, queue display."},{label:"Prototype",content:"Figma prototypes for 3 key screens. Tested with 6 staff. Iterated twice for touch target size (staff used gloves) and clinic lighting."},{label:"Test",content:"After 2-week trial: wait time dropped from 37 to 28.5 minutes (-23%). Staff error rate reduced 40%."}],outcome:"Rolled out across 14 clinics. Ongoing advisory for Phase 2 — mobile-first patient self-check-in.",future:"Phase 2 introduces WhatsApp-based pre-registration and AI-powered triage priority scoring."},
+  {tag:"Curriculum Design",title:"DT-First Engineering Curriculum",meta:"2021–Ongoing · 4 Departments · 1,200+ Students/Year",problem:"First-year engineering students arrived highly technical but struggled with ambiguity, empathy, and communication — skills needed in every real-world role.",stages:[{label:"Empathize",content:"Focus groups with alumni in industry. 91% said 'problem framing' was the skill they most wished they'd developed earlier."},{label:"Define",content:"'First-year students need a structured, practice-heavy introduction to human-centered problem solving running parallel to technical coursework — not as an add-on.'"},{label:"Ideate",content:"Benchmarked Stanford, MIT, and Olin College curricula. Faculty co-design workshop mapped integration points across CSE, Mechanical, Civil, and Electronics."},{label:"Prototype",content:"Designed a 14-week module with weekly 2-hour studio sessions and real community challenges as project briefs. Piloted with 60 students in 2021."},{label:"Test",content:"87% reported stronger confidence with open-ended problems. Faculty noted improved presentation quality. NAAC evaluators cited it as institutional best practice."}],outcome:"Now across 4 departments. 1,200+ students annually. Shared with 3 peer institutions. Recognized by AICTE in 2023.",future:"Expanding to partner engineering colleges across Maharashtra through a TEQIP-funded faculty development program in 2025."},
+  {tag:"Mentorship",title:"Smart India Hackathon — 4x Finalist Teams",meta:"2021–2023 · National Competition · Ministry of Education",problem:"Student teams with strong ideas consistently failed hackathons — not from weak solutions, but from poor problem framing, weak user research, and unfocused pitches.",stages:[{label:"Empathize",content:"Analyzed feedback from 12 past rejected teams. Common threads: technology-first framing, vague problem statements, no user validation evidence."},{label:"Define",content:"'Student hackathon teams need structured DT coaching on problem framing, user evidence, and narrative pitching — not just technical support.'"},{label:"Ideate",content:"Designed a 6-week pre-hackathon DT bootcamp: user research sprint, HMW workshop, rapid prototyping, adversarial pitch rehearsal."},{label:"Prototype",content:"Ran bootcamp with 4 teams (2021). Refined: removed 2 lecture sessions, replaced with peer critique sessions."},{label:"Test",content:"All 4 teams reached SIH finals (2021–2023). 1 team won national grand prize, EdTech, 2023. All teams cited 'user interview week' as most transformative."}],outcome:"Bootcamp curriculum shared across 8 colleges in Maharashtra. 2024 cohort currently in preparation.",future:"Launching a free open-source DT hackathon toolkit for student teams across India in collaboration with NASSCOM Foundation."}
+];
+
+const blogs=[
+  {tag:"Design Thinking",title:'Why "How Might We" is the Most Powerful Question in Innovation',meta:"Dr. Priya Mehta · March 2025 · 8 min read",content:`<p>In every innovation workshop I've ever run — from first-year engineering studios to boardrooms at multinational firms — I've watched the same transformation happen when I introduce three small words: <em>How Might We.</em></p><h4>The Problem with "Why" and "How"</h4><p>Most teams, when stuck, ask one of two questions. "Why is this broken?" leads to blame and analysis paralysis. "How do we fix it?" skips straight to solutions before the problem is understood. Both traps are comfortable, and both are deadly to real innovation.</p><p>The HMW framework, developed at Procter & Gamble in the 1970s and refined by IDEO, sits in a perfect middle ground. It assumes a problem is solvable (the "might") while keeping the solution space open (the "we" implies collaboration, not individual genius).</p><h4>A Real Example from the Classroom</h4><p>In 2023, a student team was working on improving the college canteen experience. Their original problem statement: "The canteen is too crowded and the food is bad." Unusable. I asked them to reframe using HMW. They generated 15 variations in 10 minutes — each opening a different door of possibility.</p><h4>Why "Might" Changes Everything</h4><p>The word "might" does psychological heavy lifting. It signals possibility without commitment. In my experience, teams generate 40% more ideas when the HMW is framed with "might" versus "should" or "can." The stakes feel lower. The play feels safer. And play is where breakthroughs live.</p><h4>How to Use It Well</h4><p>Three rules: First, HMWs should be neither too broad ("HMW improve education") nor too narrow ("HMW add a notification button"). Second, generate at least 10 before picking one. Third, vote on the HMW that feels most exciting, not most obvious — excitement predicts better ideation energy.</p>`},
+  {tag:"AI + Design",title:"AI Won't Replace Empathy — But It Will Amplify It",meta:"Dr. Priya Mehta · January 2025 · 6 min read",content:`<p>Every few months, someone asks me: "With AI getting so good at understanding humans, do we still need Design Thinking?" My answer is always the same — we need it more than ever.</p><h4>What AI is Actually Good At</h4><p>AI systems — particularly large language models — are extraordinary at pattern recognition across massive datasets. In a recent healthcare project, an LLM helped me cluster 300 interview quotes into thematic groups in 20 minutes — a task that previously took 2 days. The time saved was real. The insight quality was not automatically better.</p><h4>The Gap AI Cannot Close</h4><p>What AI cannot do is sit in a cramped government school classroom in rural Maharashtra and notice a teacher hesitate before touching the tablet — and understand that hesitation as institutional distrust of technology shaped by 15 years of failed government schemes. That kind of reading — contextual, embodied, deeply human — is what separates surface-level user research from transformative insight.</p><h4>The Amplification Argument</h4><p>Here's my framing: AI handles the volume, humans handle the meaning. Use AI to transcribe, cluster, and surface patterns. Use human judgment to decide which patterns matter, what's missing from the data, and what to do next. Empathy isn't a data problem. It's a presence problem. And no algorithm ships to the field.</p>`},
+  {tag:"Education",title:"Future Skills: What Every Engineer Needs That No Algorithm Can Teach",meta:"Dr. Priya Mehta · November 2024 · 10 min read",content:`<p>I've been teaching engineering students for 15 years. The technical curriculum has changed enormously — cloud computing, ML, LLMs. But the skills that make engineers genuinely effective remain the same and the hardest to teach.</p><h4>Skill 1: Comfort with Ambiguity</h4><p>Every real problem starts with a mess. No clear requirements. Multiple stakeholders with conflicting needs. Incomplete data. Yet most curricula present problems with clean boundaries and right answers. The engineers I've seen thrive treat ambiguity as information rather than failure. This is a trainable skill — Design Thinking builds it systematically.</p><h4>Skill 2: The Art of the Right Question</h4><p>The quality of your answers is bounded by the quality of your questions. Technical brilliance applied to the wrong problem is worse than mediocrity applied to the right one. In my workshops, I spend the first two sessions entirely on question formulation. It feels slow. By session three, the quality of thinking in the room has fundamentally shifted.</p><h4>Skill 3: Cross-Domain Translation</h4><p>The best engineers I've mentored can explain complex systems to non-technical stakeholders without dumbing them down. They can also absorb domain expertise from doctors, farmers, teachers — and translate it into technical requirements. This is epistemic humility, not just communication. It's recognizing that expertise is distributed and your technical knowledge is one piece of a larger puzzle.</p><h4>The Bottom Line</h4><p>We need to stop calling these "soft skills" — a phrase that implies they're secondary. They're foundational. Design Thinking, at its core, is a framework for building exactly these capacities. That's why it belongs at the center of engineering education, not in elective workshops.</p>`},
+  {tag:"Entrepreneurship",title:"From Prototype to Product: The 3 Pivots Every Student Startup Must Make",meta:"Dr. Priya Mehta · September 2024 · 7 min read",content:`<p>I've watched hundreds of student teams build impressive prototypes that never became products. The gap isn't technical ability — it's three transitions most teams don't know they need to make.</p><h4>Pivot 1: From "Our Idea" to "Their Problem"</h4><p>Student startups almost always begin with a solution. "We're building an app that does X." The fatal assumption is that X is something users want. I saw this with a team building a campus food delivery service in 2022 — beautiful app, zero traction. When they finally ran user interviews (at my insistence, 3 months in), they discovered students didn't want food delivered — they wanted to know queue lengths before walking to the canteen. The pivot took 2 weeks and outperformed the original concept by every metric.</p><h4>Pivot 2: From "Features" to "Value"</h4><p>Once a team has user validation, the next trap is feature accumulation. Every feedback session generates new requests. Teams build everything users mention and end up with bloated products that do many things poorly. The pivot is learning to say no — and to articulate, in one sentence, the single core value your product delivers. This is harder for student teams than any technical challenge I've assigned.</p><h4>Pivot 3: From "Prototype" to "Business"</h4><p>A prototype proves technical feasibility. A product requires a business model — how value is created, delivered, and captured. Run a "business model sprint" before pitching to any investor. Map your assumptions explicitly. Test the riskiest ones first. A startup that knows its assumptions are unproven is infinitely more fundable than one that doesn't know what it doesn't know.</p>`}
+];
+
+// ===== MODAL MANAGEMENT =====
+function openModal(id){const el=document.getElementById(id);el.classList.add('open');document.body.style.overflow='hidden';const firstBtn=el.querySelector('button');if(firstBtn)setTimeout(()=>firstBtn.focus(),100)}
+function closeModal(id){document.getElementById(id).classList.remove('open');document.body.style.overflow=''}
+
+function openProjectModal(i){
+  const p=projects[i];
+  document.getElementById('pmTag').textContent=p.tag;
+  document.getElementById('projectModalTitle').textContent=p.title;
+  document.getElementById('pmMeta').textContent=p.meta;
+  let html=`<h4>The Problem</h4><p>${p.problem}</p><h4>Design Thinking Process</h4>`;
+  p.stages.forEach(s=>{html+=`<div class="dt-stage"><div class="dt-stage-label">${s.label}</div><div class="dt-stage-content">${s.content}</div></div>`});
+  html+=`<h4>Outcome & Impact</h4><p>${p.outcome}</p>`;
+  if(p.future)html+=`<h4>Future Scope</h4><p>${p.future}</p>`;
+  document.getElementById('pmBody').innerHTML=html;
+  openModal('projectModal');
+}
+
+function openBlogModal(i){
+  const b=blogs[i];
+  document.getElementById('bmTag').textContent=b.tag;
+  document.getElementById('blogModalTitle').textContent=b.title;
+  document.getElementById('bmMeta').textContent=b.meta;
+  document.getElementById('bmBody').innerHTML=b.content;
+  openModal('blogModal');
+}
+
+function openBookingModal(){
+  document.getElementById('bookingFormWrap').style.display='block';
+  document.getElementById('bookingSuccess').style.display='none';
+  ['bk-name','bk-email','bk-org','bk-type','bk-date','bk-brief'].forEach(id=>{const el=document.getElementById(id);if(el){el.value='';el.classList.remove('error')}});
+  // Set min date to tomorrow
+  const tmrw=new Date();tmrw.setDate(tmrw.getDate()+1);
+  document.getElementById('bk-date').min=tmrw.toISOString().split('T')[0];
+  openModal('bookingModal');
+}
+
+function openTEDxModal(){openModal('tedxModal')}
+
+// Close on overlay click
+['projectModal','blogModal','bookingModal','tedxModal'].forEach(id=>{
+  document.getElementById(id).addEventListener('click',function(e){if(e.target===this)closeModal(id)});
+});
+// Escape key
+document.addEventListener('keydown',e=>{if(e.key==='Escape')['projectModal','blogModal','bookingModal','tedxModal'].forEach(id=>closeModal(id))});
+
+// Card keyboard interaction
+document.querySelectorAll('.proj-card[tabindex],.blog-card[tabindex]').forEach(card=>{
+  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}});
+});
+document.querySelector('.tedx-wrap').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openTEDxModal()}});
+
+// ===== HAMBURGER =====
+const hamburger=document.getElementById('hamburger');
+const mobileNav=document.getElementById('mobileNav');
+hamburger.addEventListener('click',()=>{
+  const isOpen=hamburger.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded',isOpen);
+  mobileNav.classList.toggle('open');
+  mobileNav.setAttribute('aria-hidden',!isOpen);
+});
+document.querySelectorAll('.mobile-link').forEach(link=>{
+  link.addEventListener('click',()=>{
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded','false');
+    mobileNav.classList.remove('open');
+    mobileNav.setAttribute('aria-hidden','true');
+  });
+});
+
+// ===== CONTACT FORM =====
+function submitContactForm(){
+  if(document.querySelector('.hp-field').value){return}// honeypot
+  let valid=true;
+  const fields=[
+    {id:'cf-name',errId:'err-name',check:v=>v.trim().length>1},
+    {id:'cf-email',errId:'err-email',check:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())},
+    {id:'cf-purpose',errId:'err-purpose',check:v=>v!==''},
+    {id:'cf-message',errId:'err-message',check:v=>v.trim().length>10}
+  ];
+  fields.forEach(f=>{
+    const el=document.getElementById(f.id),err=document.getElementById(f.errId);
+    if(!f.check(el.value)){el.classList.add('error');err.classList.add('show');valid=false}
+    else{el.classList.remove('error');err.classList.remove('show')}
+  });
+  if(valid){
+    const btn=document.getElementById('contactSubmitBtn');
+    btn.textContent='Sending…';btn.disabled=true;
+    setTimeout(()=>{
+      document.getElementById('formSuccess').classList.add('show');
+      btn.style.display='none';
+      ['cf-name','cf-email','cf-org','cf-purpose','cf-message'].forEach(id=>document.getElementById(id).value='');
+    },900);
+  }
+}
+['cf-name','cf-email','cf-purpose','cf-message'].forEach(id=>{
+  const el=document.getElementById(id);
+  if(el)el.addEventListener('input',()=>el.classList.remove('error'));
+});
+
+// ===== BOOKING FORM =====
+function submitBooking(){
+  let valid=true;
+  const required=['bk-name','bk-email','bk-org','bk-type','bk-date'];
+  required.forEach(id=>{const el=document.getElementById(id);if(!el.value.trim()){el.classList.add('error');valid=false}else el.classList.remove('error')});
+  const emailEl=document.getElementById('bk-email');
+  if(emailEl.value&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)){emailEl.classList.add('error');valid=false}
+  // Validate date is in future
+  const dateEl=document.getElementById('bk-date');
+  if(dateEl.value){const sel=new Date(dateEl.value),now=new Date();now.setHours(0,0,0,0);if(sel<=now){dateEl.classList.add('error');valid=false}}
+  if(valid){document.getElementById('bookingFormWrap').style.display='none';document.getElementById('bookingSuccess').style.display='block'}
+}
+
+// ===== CV DOWNLOAD (simulated) =====
+function downloadCV(e){
+  e.preventDefault();
+  // In production, replace with actual CV PDF URL
+  const a=document.createElement('a');a.href='#';a.download='Dr_Priya_Mehta_CV.pdf';
+  alert('CV download would initiate here. In production, link to: Dr_Priya_Mehta_CV.pdf');
+}
+
+// ===== SCROLL REVEAL =====
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}});
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// ===== COUNTER ANIMATION =====
+function animateCounter(el){
+  const target=parseInt(el.getAttribute('data-target'));
+  const suffix=target>=100?'+':'';
+  const duration=1800;
+  const steps=60;
+  const increment=target/steps;
+  let current=0,count=0;
+  const timer=setInterval(()=>{
+    count++;current=Math.min(Math.round(increment*count),target);
+    el.textContent=current+suffix;
+    if(current>=target)clearInterval(timer);
+  },duration/steps);
+}
+const counterObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){animateCounter(e.target);counterObs.unobserve(e.target)}});
+},{threshold:0.3});
+document.querySelectorAll('.impact-num[data-target]').forEach(el=>counterObs.observe(el));
+
+// ===== BACK TO TOP =====
+const backTop=document.getElementById('back-top');
+window.addEventListener('scroll',()=>{
+  backTop.classList.toggle('visible',window.scrollY>400);
+},{ passive: true });
+
+// ===== ACTIVE NAV HIGHLIGHT =====
+const sections=document.querySelectorAll('section[id],div[id="impact"]');
+const navLinks=document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll',()=>{
+  let current='';
+  sections.forEach(s=>{if(window.scrollY>=s.offsetTop-100)current=s.id});
+  navLinks.forEach(a=>{
+    a.style.color='';
+    if(a.getAttribute('href')==='#'+current)a.style.color='var(--accent)';
+  });
+},{passive:true});
+</script>
+</body>
+</html>
